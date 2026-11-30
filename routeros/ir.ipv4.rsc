@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv4
-# Last updated: 2026-11-29T05:51:03Z
-# Hash: sha256:c3775a9e5883b36884b8509011dce7f5d482f2101cd83ab779389fd6f06c110e
+# Last updated: 2026-11-30T06:28:53Z
+# Hash: sha256:301a88e1595a43b2ac05967d804b9a25a3079d304bcf178efdd9c8eb7ef8b2f2
 
 /ip firewall address-list remove [/ip firewall address-list find list=IRv4]
 /ip firewall address-list
@@ -250,7 +250,6 @@
 :do { add address=45.147.76.0/22 list=IRv4} on-error={}
 :do { add address=45.148.248.0/22 list=IRv4} on-error={}
 :do { add address=45.149.76.0/22 list=IRv4} on-error={}
-:do { add address=45.150.88.0/22 list=IRv4} on-error={}
 :do { add address=45.150.150.0/24 list=IRv4} on-error={}
 :do { add address=45.155.192.0/22 list=IRv4} on-error={}
 :do { add address=45.156.116.0/22 list=IRv4} on-error={}
@@ -349,11 +348,14 @@
 :do { add address=62.60.184.0/23 list=IRv4} on-error={}
 :do { add address=62.60.188.0/23 list=IRv4} on-error={}
 :do { add address=62.60.191.0/24 list=IRv4} on-error={}
-:do { add address=62.60.192.0/20 list=IRv4} on-error={}
+:do { add address=62.60.193.0/24 list=IRv4} on-error={}
+:do { add address=62.60.194.0/23 list=IRv4} on-error={}
+:do { add address=62.60.196.0/22 list=IRv4} on-error={}
+:do { add address=62.60.200.0/21 list=IRv4} on-error={}
 :do { add address=62.60.209.0/24 list=IRv4} on-error={}
 :do { add address=62.60.210.0/23 list=IRv4} on-error={}
 :do { add address=62.60.212.0/22 list=IRv4} on-error={}
-:do { add address=62.60.218.0/23 list=IRv4} on-error={}
+:do { add address=62.60.219.0/24 list=IRv4} on-error={}
 :do { add address=62.60.220.0/22 list=IRv4} on-error={}
 :do { add address=62.102.128.0/20 list=IRv4} on-error={}
 :do { add address=62.106.95.0/24 list=IRv4} on-error={}
@@ -497,26 +499,21 @@
 :do { add address=85.133.146.0/23 list=IRv4} on-error={}
 :do { add address=85.133.148.0/23 list=IRv4} on-error={}
 :do { add address=85.133.150.0/24 list=IRv4} on-error={}
-:do { add address=85.133.153.0/24 list=IRv4} on-error={}
 :do { add address=85.133.154.0/23 list=IRv4} on-error={}
 :do { add address=85.133.156.0/22 list=IRv4} on-error={}
-:do { add address=85.133.160.0/22 list=IRv4} on-error={}
-:do { add address=85.133.164.0/24 list=IRv4} on-error={}
-:do { add address=85.133.166.0/23 list=IRv4} on-error={}
-:do { add address=85.133.168.0/21 list=IRv4} on-error={}
-:do { add address=85.133.176.0/20 list=IRv4} on-error={}
+:do { add address=85.133.160.0/19 list=IRv4} on-error={}
 :do { add address=85.133.192.0/22 list=IRv4} on-error={}
 :do { add address=85.133.198.0/24 list=IRv4} on-error={}
 :do { add address=85.133.200.0/24 list=IRv4} on-error={}
 :do { add address=85.133.202.0/24 list=IRv4} on-error={}
-:do { add address=85.133.204.0/23 list=IRv4} on-error={}
+:do { add address=85.133.205.0/24 list=IRv4} on-error={}
 :do { add address=85.133.206.0/24 list=IRv4} on-error={}
 :do { add address=85.133.208.0/22 list=IRv4} on-error={}
 :do { add address=85.133.212.0/23 list=IRv4} on-error={}
 :do { add address=85.133.217.0/24 list=IRv4} on-error={}
 :do { add address=85.133.218.0/24 list=IRv4} on-error={}
 :do { add address=85.133.220.0/22 list=IRv4} on-error={}
-:do { add address=85.133.224.0/23 list=IRv4} on-error={}
+:do { add address=85.133.225.0/24 list=IRv4} on-error={}
 :do { add address=85.133.226.0/24 list=IRv4} on-error={}
 :do { add address=85.133.229.0/24 list=IRv4} on-error={}
 :do { add address=85.133.230.0/23 list=IRv4} on-error={}
@@ -576,7 +573,10 @@
 :do { add address=87.107.104.0/23 list=IRv4} on-error={}
 :do { add address=87.107.108.0/22 list=IRv4} on-error={}
 :do { add address=87.107.112.0/20 list=IRv4} on-error={}
-:do { add address=87.107.128.0/20 list=IRv4} on-error={}
+:do { add address=87.107.128.0/23 list=IRv4} on-error={}
+:do { add address=87.107.130.0/24 list=IRv4} on-error={}
+:do { add address=87.107.132.0/22 list=IRv4} on-error={}
+:do { add address=87.107.136.0/21 list=IRv4} on-error={}
 :do { add address=87.107.144.0/21 list=IRv4} on-error={}
 :do { add address=87.107.152.0/22 list=IRv4} on-error={}
 :do { add address=87.107.159.0/24 list=IRv4} on-error={}
@@ -817,7 +817,6 @@
 :do { add address=91.217.166.0/24 list=IRv4} on-error={}
 :do { add address=91.217.177.0/24 list=IRv4} on-error={}
 :do { add address=91.219.116.0/24 list=IRv4} on-error={}
-:do { add address=91.220.79.0/24 list=IRv4} on-error={}
 :do { add address=91.220.113.0/24 list=IRv4} on-error={}
 :do { add address=91.220.243.0/24 list=IRv4} on-error={}
 :do { add address=91.221.240.0/23 list=IRv4} on-error={}
@@ -978,11 +977,12 @@
 :do { add address=94.183.231.0/24 list=IRv4} on-error={}
 :do { add address=94.183.237.0/24 list=IRv4} on-error={}
 :do { add address=94.183.240.0/24 list=IRv4} on-error={}
-:do { add address=94.183.248.0/24 list=IRv4} on-error={}
 :do { add address=94.184.0.0/23 list=IRv4} on-error={}
 :do { add address=94.184.2.0/24 list=IRv4} on-error={}
 :do { add address=94.184.4.0/22 list=IRv4} on-error={}
-:do { add address=94.184.8.0/21 list=IRv4} on-error={}
+:do { add address=94.184.9.0/24 list=IRv4} on-error={}
+:do { add address=94.184.10.0/23 list=IRv4} on-error={}
+:do { add address=94.184.12.0/22 list=IRv4} on-error={}
 :do { add address=94.184.16.0/20 list=IRv4} on-error={}
 :do { add address=94.184.32.0/22 list=IRv4} on-error={}
 :do { add address=94.184.36.0/24 list=IRv4} on-error={}
@@ -1084,8 +1084,7 @@
 :do { add address=103.130.146.0/23 list=IRv4} on-error={}
 :do { add address=103.132.228.0/23 list=IRv4} on-error={}
 :do { add address=103.140.128.0/23 list=IRv4} on-error={}
-:do { add address=103.215.220.0/24 list=IRv4} on-error={}
-:do { add address=103.215.222.0/23 list=IRv4} on-error={}
+:do { add address=103.215.220.0/22 list=IRv4} on-error={}
 :do { add address=103.216.60.0/22 list=IRv4} on-error={}
 :do { add address=103.217.124.0/22 list=IRv4} on-error={}
 :do { add address=103.231.136.0/22 list=IRv4} on-error={}
@@ -1851,7 +1850,8 @@
 :do { add address=188.212.22.0/24 list=IRv4} on-error={}
 :do { add address=188.212.48.0/20 list=IRv4} on-error={}
 :do { add address=188.212.64.0/19 list=IRv4} on-error={}
-:do { add address=188.212.96.0/22 list=IRv4} on-error={}
+:do { add address=188.212.96.0/23 list=IRv4} on-error={}
+:do { add address=188.212.99.0/24 list=IRv4} on-error={}
 :do { add address=188.212.144.0/21 list=IRv4} on-error={}
 :do { add address=188.212.160.0/19 list=IRv4} on-error={}
 :do { add address=188.212.200.0/21 list=IRv4} on-error={}
@@ -2098,7 +2098,6 @@
 :do { add address=212.33.210.0/23 list=IRv4} on-error={}
 :do { add address=212.33.212.0/22 list=IRv4} on-error={}
 :do { add address=212.33.216.0/21 list=IRv4} on-error={}
-:do { add address=212.46.45.0/24 list=IRv4} on-error={}
 :do { add address=212.80.1.0/24 list=IRv4} on-error={}
 :do { add address=212.80.2.0/23 list=IRv4} on-error={}
 :do { add address=212.80.4.0/23 list=IRv4} on-error={}
@@ -2143,7 +2142,7 @@
 :do { add address=217.25.48.0/20 list=IRv4} on-error={}
 :do { add address=217.26.222.0/24 list=IRv4} on-error={}
 :do { add address=217.60.238.0/24 list=IRv4} on-error={}
-:do { add address=217.60.242.0/23 list=IRv4} on-error={}
+:do { add address=217.60.243.0/24 list=IRv4} on-error={}
 :do { add address=217.60.255.0/24 list=IRv4} on-error={}
 :do { add address=217.66.192.0/19 list=IRv4} on-error={}
 :do { add address=217.77.112.0/20 list=IRv4} on-error={}
