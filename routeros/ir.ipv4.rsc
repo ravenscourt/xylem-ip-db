@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv4
-# Last updated: 2026-12-06T15:31:40Z
-# Hash: sha256:980d343e3af6fd8d86a3e4e494723edc29d7b83120fbeb5a9dcbce0489ade00a
+# Last updated: 2026-12-07T00:12:37Z
+# Hash: sha256:65a068f81cabb827da3a2808e394d457a6c9f220bdd8d591e2b65f75a4b3e1c9
 
 /ip firewall address-list remove [/ip firewall address-list find list=IRv4]
 /ip firewall address-list
@@ -1078,7 +1078,6 @@
 :do { add address=100.64.0.0/10 list=IRv4 comment="Mobile Network CGNAT"} on-error={}
 :do { add address=103.111.69.0/24 list=IRv4} on-error={}
 :do { add address=103.111.71.0/24 list=IRv4} on-error={}
-:do { add address=103.130.144.0/24 list=IRv4} on-error={}
 :do { add address=103.130.146.0/23 list=IRv4} on-error={}
 :do { add address=103.132.228.0/23 list=IRv4} on-error={}
 :do { add address=103.140.128.0/23 list=IRv4} on-error={}
