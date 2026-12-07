@@ -1,7 +1,7 @@
 # Country: China (CN)
 # Type: IPv4
-# Last updated: 2026-12-04T20:27:52Z
-# Hash: sha256:ac7a984bdb878d4deda89993b5395246ebc32c82308fde2cebe7845f4da3670f
+# Last updated: 2026-12-07T06:48:04Z
+# Hash: sha256:1b718e509577b288f90693c7844a8193262f7ee1c172005a1b6ba4d4c4cce68b
 
 /ip firewall address-list remove [/ip firewall address-list find list=CNv4]
 /ip firewall address-list
@@ -3276,10 +3276,6 @@
 :do { add address=203.223.20.0/24 list=CNv4} on-error={}
 :do { add address=204.77.130.0/24 list=CNv4} on-error={}
 :do { add address=205.198.19.0/24 list=CNv4} on-error={}
-:do { add address=207.57.167.0/24 list=CNv4} on-error={}
-:do { add address=207.57.168.0/24 list=CNv4} on-error={}
-:do { add address=207.57.174.0/24 list=CNv4} on-error={}
-:do { add address=207.57.182.0/24 list=CNv4} on-error={}
 :do { add address=210.2.0.0/23 list=CNv4} on-error={}
 :do { add address=210.2.4.8/32 list=CNv4 comment="CNNIC SDNS"} on-error={}
 :do { add address=210.5.128.0/19 list=CNv4} on-error={}

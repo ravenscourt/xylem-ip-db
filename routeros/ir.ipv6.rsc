@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv6
-# Last updated: 2026-12-04T20:27:50Z
-# Hash: sha256:38bcf38e714983da90eb0f0ca1784601ff5ced142f676423315930bb282a288c
+# Last updated: 2026-12-07T06:48:01Z
+# Hash: sha256:4c2ff4e2496604d695f6ece8492889ebca5305da05fbd316658064e00a4e6dc6
 
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=IRv6]
 /ipv6 firewall address-list
@@ -11,7 +11,8 @@
 :do { add address=2001:16c0:5000::/48 list=IRv6} on-error={}
 :do { add address=2001:3040::/29 list=IRv6} on-error={}
 :do { add address=2001:30c0::/48 list=IRv6} on-error={}
-:do { add address=2001:39c0::/29 list=IRv6} on-error={}
+:do { add address=2001:39c0::/30 list=IRv6} on-error={}
+:do { add address=2001:39c4::/31 list=IRv6} on-error={}
 :do { add address=2001:4188::/48 list=IRv6} on-error={}
 :do { add address=2001:4188:2::/48 list=IRv6} on-error={}
 :do { add address=2001:4188:17::/48 list=IRv6} on-error={}
@@ -201,8 +202,6 @@
 :do { add address=2a10:8880::/29 list=IRv6} on-error={}
 :do { add address=2a10:a440::/29 list=IRv6} on-error={}
 :do { add address=2a10:a780::/29 list=IRv6} on-error={}
-:do { add address=2a10:b240::/29 list=IRv6} on-error={}
-:do { add address=2a10:c4c0::/29 list=IRv6} on-error={}
 :do { add address=2a10:ed40:2::/47 list=IRv6} on-error={}
 :do { add address=2a10:ed40:4::/46 list=IRv6} on-error={}
 :do { add address=2a10:ed40:9::/48 list=IRv6} on-error={}
@@ -221,7 +220,6 @@
 :do { add address=2a12:3ec0::/47 list=IRv6} on-error={}
 :do { add address=2a12:5440::/48 list=IRv6} on-error={}
 :do { add address=2a12:5440:7::/48 list=IRv6} on-error={}
-:do { add address=2a12:8840::/29 list=IRv6} on-error={}
 :do { add address=2a12:93c0::/29 list=IRv6} on-error={}
 :do { add address=2a13:1740::/29 list=IRv6} on-error={}
 :do { add address=2a13:5ac0:400::/38 list=IRv6} on-error={}
@@ -234,7 +232,7 @@
 :do { add address=2a13:f1c0::/29 list=IRv6} on-error={}
 :do { add address=2a13:f480::/29 list=IRv6} on-error={}
 :do { add address=2a14:11c0::/29 list=IRv6} on-error={}
-:do { add address=2a14:4f80:800::/37 list=IRv6} on-error={}
+:do { add address=2a14:4f80:800::/38 list=IRv6} on-error={}
 :do { add address=2a14:4f85::/38 list=IRv6} on-error={}
 :do { add address=2a14:52c0:ae43::/48 list=IRv6} on-error={}
 :do { add address=2a14:5ac0::/32 list=IRv6} on-error={}
