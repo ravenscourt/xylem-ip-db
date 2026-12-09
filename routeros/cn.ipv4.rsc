@@ -1,7 +1,7 @@
 # Country: China (CN)
 # Type: IPv4
-# Last updated: 2026-12-08T17:51:30Z
-# Hash: sha256:615dcc2b27175e4a0b5c278d7ae9a6036885f7b16994e48601e958647f2ab8b3
+# Last updated: 2026-12-09T03:23:49Z
+# Hash: sha256:1433b5f5100d1735d2b0e83f3c8f7ad46d72d5ab0eefc2f05d06d8f61c21d15d
 
 /ip firewall address-list remove [/ip firewall address-list find list=CNv4]
 /ip firewall address-list
@@ -70,10 +70,6 @@
 :do { add address=14.144.0.0/12 list=CNv4} on-error={}
 :do { add address=14.204.0.0/15 list=CNv4} on-error={}
 :do { add address=14.208.0.0/12 list=CNv4} on-error={}
-:do { add address=14.226.104.0/21 list=CNv4} on-error={}
-:do { add address=14.226.168.0/21 list=CNv4} on-error={}
-:do { add address=14.227.96.0/20 list=CNv4} on-error={}
-:do { add address=14.227.192.0/20 list=CNv4} on-error={}
 :do { add address=14.255.16.0/24 list=CNv4} on-error={}
 :do { add address=14.255.238.0/24 list=CNv4} on-error={}
 :do { add address=14.255.254.0/24 list=CNv4} on-error={}
@@ -364,7 +360,6 @@
 :do { add address=43.255.96.0/22 list=CNv4} on-error={}
 :do { add address=43.255.184.0/22 list=CNv4} on-error={}
 :do { add address=43.255.200.0/22 list=CNv4} on-error={}
-:do { add address=43.255.212.0/22 list=CNv4} on-error={}
 :do { add address=43.255.224.0/22 list=CNv4} on-error={}
 :do { add address=45.12.88.0/24 list=CNv4} on-error={}
 :do { add address=45.12.90.0/24 list=CNv4} on-error={}
@@ -1254,7 +1249,6 @@
 :do { add address=103.227.136.0/22 list=CNv4} on-error={}
 :do { add address=103.227.228.0/22 list=CNv4} on-error={}
 :do { add address=103.228.136.0/22 list=CNv4} on-error={}
-:do { add address=103.228.160.0/22 list=CNv4} on-error={}
 :do { add address=103.228.204.0/23 list=CNv4} on-error={}
 :do { add address=103.228.208.0/22 list=CNv4} on-error={}
 :do { add address=103.228.228.0/23 list=CNv4} on-error={}
@@ -2098,6 +2092,7 @@
 :do { add address=119.57.96.0/22 list=CNv4} on-error={}
 :do { add address=119.57.100.0/23 list=CNv4} on-error={}
 :do { add address=119.57.102.0/24 list=CNv4} on-error={}
+:do { add address=119.57.112.0/20 list=CNv4} on-error={}
 :do { add address=119.57.132.0/22 list=CNv4} on-error={}
 :do { add address=119.57.136.0/21 list=CNv4} on-error={}
 :do { add address=119.57.160.0/20 list=CNv4} on-error={}
@@ -2508,7 +2503,6 @@
 :do { add address=133.226.32.0/20 list=CNv4} on-error={}
 :do { add address=134.175.0.0/16 list=CNv4} on-error={}
 :do { add address=138.252.72.0/23 list=CNv4} on-error={}
-:do { add address=139.5.60.0/22 list=CNv4} on-error={}
 :do { add address=139.9.0.0/18 list=CNv4} on-error={}
 :do { add address=139.9.64.0/19 list=CNv4} on-error={}
 :do { add address=139.9.96.0/23 list=CNv4} on-error={}
@@ -2647,11 +2641,8 @@
 :do { add address=157.0.0.0/16 list=CNv4} on-error={}
 :do { add address=157.10.35.0/24 list=CNv4} on-error={}
 :do { add address=157.10.112.0/23 list=CNv4} on-error={}
-:do { add address=157.15.104.0/23 list=CNv4} on-error={}
 :do { add address=157.18.0.0/16 list=CNv4} on-error={}
-:do { add address=157.20.246.0/23 list=CNv4} on-error={}
 :do { add address=157.61.0.0/16 list=CNv4} on-error={}
-:do { add address=157.66.164.0/23 list=CNv4} on-error={}
 :do { add address=157.119.28.0/22 list=CNv4} on-error={}
 :do { add address=157.119.172.0/22 list=CNv4} on-error={}
 :do { add address=157.119.252.0/22 list=CNv4} on-error={}
@@ -2665,15 +2656,13 @@
 :do { add address=159.27.0.0/16 list=CNv4} on-error={}
 :do { add address=159.75.0.0/16 list=CNv4} on-error={}
 :do { add address=159.226.0.0/16 list=CNv4} on-error={}
-:do { add address=160.19.76.0/23 list=CNv4} on-error={}
-:do { add address=160.19.208.0/23 list=CNv4} on-error={}
-:do { add address=160.19.210.0/24 list=CNv4} on-error={}
 :do { add address=160.20.18.0/23 list=CNv4} on-error={}
 :do { add address=160.22.188.0/24 list=CNv4} on-error={}
 :do { add address=160.25.194.0/23 list=CNv4} on-error={}
 :do { add address=160.30.230.0/23 list=CNv4} on-error={}
 :do { add address=160.83.110.0/24 list=CNv4} on-error={}
 :do { add address=160.187.128.0/23 list=CNv4} on-error={}
+:do { add address=160.191.0.0/24 list=CNv4} on-error={}
 :do { add address=160.191.195.0/24 list=CNv4} on-error={}
 :do { add address=160.202.152.0/22 list=CNv4} on-error={}
 :do { add address=160.202.212.0/22 list=CNv4} on-error={}
@@ -2689,6 +2678,7 @@
 :do { add address=162.105.0.0/16 list=CNv4} on-error={}
 :do { add address=163.0.0.0/16 list=CNv4} on-error={}
 :do { add address=163.47.4.0/22 list=CNv4} on-error={}
+:do { add address=163.52.28.0/23 list=CNv4} on-error={}
 :do { add address=163.53.44.0/23 list=CNv4} on-error={}
 :do { add address=163.53.60.0/22 list=CNv4} on-error={}
 :do { add address=163.53.88.0/21 list=CNv4} on-error={}
@@ -3477,7 +3467,7 @@
 :do { add address=211.155.32.0/19 list=CNv4} on-error={}
 :do { add address=211.155.80.0/20 list=CNv4} on-error={}
 :do { add address=211.155.128.0/19 list=CNv4} on-error={}
-:do { add address=211.155.168.0/21 list=CNv4} on-error={}
+:do { add address=211.155.160.0/20 list=CNv4} on-error={}
 :do { add address=211.155.176.0/22 list=CNv4} on-error={}
 :do { add address=211.155.184.0/21 list=CNv4} on-error={}
 :do { add address=211.155.224.0/21 list=CNv4} on-error={}
