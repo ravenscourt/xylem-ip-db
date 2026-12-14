@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv6
-# Last updated: 2026-12-14T03:25:09Z
-# Hash: sha256:62284d132a1c2aab0bbd49a091b2b02c87775420596b624afedd3fb2e51f70bd
+# Last updated: 2026-12-14T07:40:21Z
+# Hash: sha256:92bdd854f009901c653ea692a9ca5e3dccd545dbc67054447327df176e54aff5
 
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=IRv6]
 /ipv6 firewall address-list
@@ -20,7 +20,10 @@
 :do { add address=2001:4c88::/32 list=IRv6} on-error={}
 :do { add address=2606:4700:20::681a:8a1/128 list=IRv6 comment="Exir Dynamic IP - pro.exir.io"} on-error={}
 :do { add address=2606:4700:20::681a:9a1/128 list=IRv6 comment="Exir Dynamic IP - pro.exir.io"} on-error={}
+:do { add address=2606:4700:20::681a:aed/128 list=IRv6 comment="Exir Dynamic IP - api.exir.io"} on-error={}
+:do { add address=2606:4700:20::681a:bed/128 list=IRv6 comment="Exir Dynamic IP - api.exir.io"} on-error={}
 :do { add address=2606:4700:20::ac43:475b/128 list=IRv6 comment="Exir Dynamic IP - pro.exir.io"} on-error={}
+:do { add address=2606:4700:20::ac43:48b7/128 list=IRv6 comment="Exir Dynamic IP - api.exir.io"} on-error={}
 :do { add address=2a00:1198::/48 list=IRv6} on-error={}
 :do { add address=2a00:15c8::/29 list=IRv6} on-error={}
 :do { add address=2a00:52e0::/32 list=IRv6} on-error={}

@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv4
-# Last updated: 2026-12-14T03:25:09Z
-# Hash: sha256:dce55f35a4f5b2c6d960690308c8d1e097297a0de3811986743dc0163b8c4680
+# Last updated: 2026-12-14T07:40:21Z
+# Hash: sha256:f35a531c803fd0052b389a7dc77b5867d38035d2642ae10bb4b2a0f4e0518a01
 
 /ip firewall address-list remove [/ip firewall address-list find list=IRv4]
 /ip firewall address-list
@@ -1120,6 +1120,8 @@
 :do { add address=103.231.136.0/22 list=IRv4} on-error={}
 :do { add address=104.26.8.161/32 list=IRv4 comment="Exir Dynamic IP - pro.exir.io"} on-error={}
 :do { add address=104.26.9.161/32 list=IRv4 comment="Exir Dynamic IP - pro.exir.io"} on-error={}
+:do { add address=104.26.10.237/32 list=IRv4 comment="Exir Dynamic IP - api.exir.io"} on-error={}
+:do { add address=104.26.11.237/32 list=IRv4 comment="Exir Dynamic IP - api.exir.io"} on-error={}
 :do { add address=109.68.217.0/24 list=IRv4} on-error={}
 :do { add address=109.70.76.0/23 list=IRv4} on-error={}
 :do { add address=109.70.78.0/24 list=IRv4} on-error={}
@@ -1223,6 +1225,7 @@
 :do { add address=164.215.128.0/17 list=IRv4} on-error={}
 :do { add address=171.22.24.0/22 list=IRv4} on-error={}
 :do { add address=172.67.71.91/32 list=IRv4 comment="Exir Dynamic IP - pro.exir.io"} on-error={}
+:do { add address=172.67.72.183/32 list=IRv4 comment="Exir Dynamic IP - api.exir.io"} on-error={}
 :do { add address=172.80.128.0/17 list=IRv4} on-error={}
 :do { add address=176.10.95.0/24 list=IRv4} on-error={}
 :do { add address=176.46.134.0/24 list=IRv4} on-error={}
