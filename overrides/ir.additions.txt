@@ -31,6 +31,8 @@
 
 # Exir Dynamic IP
 pro.exir.io
+exir.io
+api.exir.io
 
 # IraniCard Panel API
 api.iranicard.ir
