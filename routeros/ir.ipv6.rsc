@@ -1,14 +1,18 @@
 # Country: Iran (IR)
 # Type: IPv6
-# Last updated: 2026-11-09T15:23:38Z
-# Hash: sha256:9acd4f22c3244a2b60fc12e513e3655a1e3e3f35d4624550a7bd95c65f0c72ea
+# Last updated: 2026-12-14T03:25:09Z
+# Hash: sha256:62284d132a1c2aab0bbd49a091b2b02c87775420596b624afedd3fb2e51f70bd
 
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=IRv6]
 /ipv6 firewall address-list
+:do { add address=2001:678:b0::/47 list=IRv6} on-error={}
 :do { add address=2001:678:428::/48 list=IRv6} on-error={}
+:do { add address=2001:14e8:c::/48 list=IRv6} on-error={}
+:do { add address=2001:16c0:5000::/48 list=IRv6} on-error={}
 :do { add address=2001:3040::/29 list=IRv6} on-error={}
 :do { add address=2001:30c0::/48 list=IRv6} on-error={}
-:do { add address=2001:39c0::/29 list=IRv6} on-error={}
+:do { add address=2001:39c0::/30 list=IRv6} on-error={}
+:do { add address=2001:39c4::/31 list=IRv6} on-error={}
 :do { add address=2001:4188::/48 list=IRv6} on-error={}
 :do { add address=2001:4188:2::/48 list=IRv6} on-error={}
 :do { add address=2001:4188:17::/48 list=IRv6} on-error={}
@@ -28,6 +32,7 @@
 :do { add address=2a01:4ac0:2::/48 list=IRv6} on-error={}
 :do { add address=2a01:4ac0:4::/47 list=IRv6} on-error={}
 :do { add address=2a01:4ac0:6::/48 list=IRv6} on-error={}
+:do { add address=2a01:5500:ffff::/48 list=IRv6} on-error={}
 :do { add address=2a01:5ec0:1000::/36 list=IRv6} on-error={}
 :do { add address=2a01:5ec0:2000::/35 list=IRv6} on-error={}
 :do { add address=2a01:5ec0:5000::/36 list=IRv6} on-error={}
@@ -77,6 +82,7 @@
 :do { add address=2a03:57c0::/32 list=IRv6} on-error={}
 :do { add address=2a03:5840:13e::/48 list=IRv6} on-error={}
 :do { add address=2a03:6da0::/32 list=IRv6} on-error={}
+:do { add address=2a03:9381::/48 list=IRv6} on-error={}
 :do { add address=2a03:9381:9::/48 list=IRv6} on-error={}
 :do { add address=2a03:9381:b::/48 list=IRv6} on-error={}
 :do { add address=2a03:9381:c::/48 list=IRv6} on-error={}
@@ -100,15 +106,16 @@
 :do { add address=2a04:2f01:4::/48 list=IRv6} on-error={}
 :do { add address=2a04:5040:6003::/48 list=IRv6} on-error={}
 :do { add address=2a04:87c1::/32 list=IRv6} on-error={}
+:do { add address=2a04:9240::/29 list=IRv6} on-error={}
 :do { add address=2a04:aa00::/31 list=IRv6} on-error={}
 :do { add address=2a04:acc0:10::/44 list=IRv6} on-error={}
 :do { add address=2a04:acc4::/30 list=IRv6} on-error={}
 :do { add address=2a04:c147::/33 list=IRv6} on-error={}
 :do { add address=2a04:da40::/29 list=IRv6} on-error={}
+:do { add address=2a04:dac0::/29 list=IRv6} on-error={}
 :do { add address=2a04:f080::/29 list=IRv6} on-error={}
 :do { add address=2a05:e00::/32 list=IRv6} on-error={}
 :do { add address=2a05:1a00::/26 list=IRv6} on-error={}
-:do { add address=2a05:2d80::/48 list=IRv6} on-error={}
 :do { add address=2a05:3e40::/29 list=IRv6} on-error={}
 :do { add address=2a05:5440::/32 list=IRv6} on-error={}
 :do { add address=2a05:63c0::/29 list=IRv6} on-error={}
@@ -122,7 +129,9 @@
 :do { add address=2a05:9080:12::/48 list=IRv6} on-error={}
 :do { add address=2a05:9080:14::/48 list=IRv6} on-error={}
 :do { add address=2a05:9a00::/29 list=IRv6} on-error={}
-:do { add address=2a05:ab80::/48 list=IRv6} on-error={}
+:do { add address=2a05:9d80::/29 list=IRv6} on-error={}
+:do { add address=2a05:ab80::/47 list=IRv6} on-error={}
+:do { add address=2a05:ab80:3::/48 list=IRv6} on-error={}
 :do { add address=2a05:ab80:100::/48 list=IRv6} on-error={}
 :do { add address=2a05:ab80:200::/48 list=IRv6} on-error={}
 :do { add address=2a05:c180::/32 list=IRv6} on-error={}
@@ -145,17 +154,14 @@
 :do { add address=2a07:c200::/29 list=IRv6} on-error={}
 :do { add address=2a07:dcc0::/29 list=IRv6} on-error={}
 :do { add address=2a07:e440::/29 list=IRv6} on-error={}
-:do { add address=2a09:2b80:2::/48 list=IRv6} on-error={}
 :do { add address=2a09:2b80:4::/47 list=IRv6} on-error={}
 :do { add address=2a09:2b80:6::/48 list=IRv6} on-error={}
 :do { add address=2a09:2b80:10::/48 list=IRv6} on-error={}
-:do { add address=2a09:2b80:15::/48 list=IRv6} on-error={}
+:do { add address=2a0a:4100::/47 list=IRv6} on-error={}
 :do { add address=2a0a:4b80::/30 list=IRv6} on-error={}
 :do { add address=2a0a:4e00::/29 list=IRv6} on-error={}
-:do { add address=2a0a:5e80::/48 list=IRv6} on-error={}
 :do { add address=2a0a:74c0::/32 list=IRv6} on-error={}
 :do { add address=2a0a:fbc0::/29 list=IRv6} on-error={}
-:do { add address=2a0b:1fc0::/29 list=IRv6} on-error={}
 :do { add address=2a0b:5047:2141::/48 list=IRv6} on-error={}
 :do { add address=2a0b:e004::/48 list=IRv6} on-error={}
 :do { add address=2a0c:100::/29 list=IRv6} on-error={}
@@ -169,10 +175,15 @@
 :do { add address=2a0c:d080::/32 list=IRv6} on-error={}
 :do { add address=2a0d:4ac0::/40 list=IRv6} on-error={}
 :do { add address=2a0d:6600::/29 list=IRv6} on-error={}
+:do { add address=2a0d:c640::/29 list=IRv6} on-error={}
 :do { add address=2a0d:d580::/32 list=IRv6} on-error={}
 :do { add address=2a0e::/26 list=IRv6} on-error={}
+:do { add address=2a0e:8340:1::/48 list=IRv6} on-error={}
+:do { add address=2a0e:8340:2::/47 list=IRv6} on-error={}
+:do { add address=2a0e:8340:4::/47 list=IRv6} on-error={}
 :do { add address=2a0e:b082::/31 list=IRv6} on-error={}
 :do { add address=2a0e:e780:1::/48 list=IRv6} on-error={}
+:do { add address=2a0e:e780:2::/48 list=IRv6} on-error={}
 :do { add address=2a0f:2b84:1::/48 list=IRv6} on-error={}
 :do { add address=2a0f:51c0::/29 list=IRv6} on-error={}
 :do { add address=2a0f:6400::/29 list=IRv6} on-error={}
@@ -186,13 +197,14 @@
 :do { add address=2a10:5c40::/29 list=IRv6} on-error={}
 :do { add address=2a10:6140::/29 list=IRv6} on-error={}
 :do { add address=2a10:8180::/29 list=IRv6} on-error={}
+:do { add address=2a10:8880::/29 list=IRv6} on-error={}
 :do { add address=2a10:a440::/29 list=IRv6} on-error={}
 :do { add address=2a10:a780::/29 list=IRv6} on-error={}
-:do { add address=2a10:b240::/29 list=IRv6} on-error={}
-:do { add address=2a10:c4c0::/29 list=IRv6} on-error={}
 :do { add address=2a10:ed40:2::/47 list=IRv6} on-error={}
-:do { add address=2a10:ed40:4::/46 list=IRv6} on-error={}
+:do { add address=2a10:ed40:5::/48 list=IRv6} on-error={}
+:do { add address=2a10:ed40:6::/47 list=IRv6} on-error={}
 :do { add address=2a10:ed40:9::/48 list=IRv6} on-error={}
+:do { add address=2a10:ed40:a::/47 list=IRv6} on-error={}
 :do { add address=2a10:ef00::/29 list=IRv6} on-error={}
 :do { add address=2a10:f980::/29 list=IRv6} on-error={}
 :do { add address=2a10:fa80:1a::/48 list=IRv6} on-error={}
@@ -207,26 +219,24 @@
 :do { add address=2a12:3ec0::/47 list=IRv6} on-error={}
 :do { add address=2a12:5440::/48 list=IRv6} on-error={}
 :do { add address=2a12:5440:7::/48 list=IRv6} on-error={}
-:do { add address=2a12:8840::/29 list=IRv6} on-error={}
 :do { add address=2a12:93c0::/29 list=IRv6} on-error={}
 :do { add address=2a13:1740::/29 list=IRv6} on-error={}
 :do { add address=2a13:5ac0:400::/38 list=IRv6} on-error={}
 :do { add address=2a13:83c0::/48 list=IRv6} on-error={}
 :do { add address=2a13:9540::/29 list=IRv6} on-error={}
 :do { add address=2a13:bf00:16::/48 list=IRv6} on-error={}
-:do { add address=2a13:d000::/29 list=IRv6} on-error={}
 :do { add address=2a13:ef80::/48 list=IRv6} on-error={}
 :do { add address=2a13:ef80:3::/48 list=IRv6} on-error={}
 :do { add address=2a13:f140::/29 list=IRv6} on-error={}
 :do { add address=2a13:f1c0::/29 list=IRv6} on-error={}
 :do { add address=2a13:f480::/29 list=IRv6} on-error={}
 :do { add address=2a14:11c0::/29 list=IRv6} on-error={}
-:do { add address=2a14:4f80:800::/37 list=IRv6} on-error={}
+:do { add address=2a14:4f80:800::/38 list=IRv6} on-error={}
 :do { add address=2a14:4f85::/38 list=IRv6} on-error={}
-:do { add address=2a14:52c0:4042::/48 list=IRv6} on-error={}
 :do { add address=2a14:52c0:ae43::/48 list=IRv6} on-error={}
 :do { add address=2a14:5ac0::/32 list=IRv6} on-error={}
 :do { add address=2a14:5ec0::/29 list=IRv6} on-error={}
+:do { add address=2a14:6e40:3::/48 list=IRv6} on-error={}
 :do { add address=2a14:7780::/31 list=IRv6} on-error={}
 :do { add address=2a14:79c0::/48 list=IRv6} on-error={}
 :do { add address=2a14:a980::/48 list=IRv6} on-error={}
