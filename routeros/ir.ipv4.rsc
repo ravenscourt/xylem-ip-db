@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv4
-# Last updated: 2026-12-16T16:53:27Z
-# Hash: sha256:602f09389d12f26f19d9dccd8276865d23b01879060cd813a3ed91b0a6e57d07
+# Last updated: 2026-12-17T00:03:08Z
+# Hash: sha256:50a6afcc875bd04c776abfa80955be28794d5b62d4ec551fbe57aa318674893b
 
 /ip firewall address-list remove [/ip firewall address-list find list=IRv4]
 /ip firewall address-list
@@ -385,11 +385,7 @@
 :do { add address=62.193.18.0/24 list=IRv4} on-error={}
 :do { add address=62.193.20.0/24 list=IRv4} on-error={}
 :do { add address=62.204.61.0/24 list=IRv4} on-error={}
-:do { add address=62.220.96.0/21 list=IRv4} on-error={}
-:do { add address=62.220.104.0/22 list=IRv4} on-error={}
-:do { add address=62.220.108.0/23 list=IRv4} on-error={}
-:do { add address=62.220.110.0/24 list=IRv4} on-error={}
-:do { add address=62.220.112.0/20 list=IRv4} on-error={}
+:do { add address=62.220.96.0/19 list=IRv4} on-error={}
 :do { add address=66.79.96.0/21 list=IRv4} on-error={}
 :do { add address=66.79.104.0/24 list=IRv4} on-error={}
 :do { add address=66.79.106.0/23 list=IRv4} on-error={}
@@ -849,6 +845,7 @@
 :do { add address=91.217.64.0/23 list=IRv4} on-error={}
 :do { add address=91.217.166.0/24 list=IRv4} on-error={}
 :do { add address=91.217.177.0/24 list=IRv4} on-error={}
+:do { add address=91.219.116.0/24 list=IRv4} on-error={}
 :do { add address=91.220.79.0/24 list=IRv4} on-error={}
 :do { add address=91.220.113.0/24 list=IRv4} on-error={}
 :do { add address=91.220.243.0/24 list=IRv4} on-error={}
