@@ -1,7 +1,7 @@
 # Country: China (CN)
 # Type: IPv4
-# Last updated: 2026-12-16T16:53:28Z
-# Hash: sha256:c834972554ccfa872a8b59f917a17bdc6d6f7db02527049831899bdfaf23fa2a
+# Last updated: 2026-12-17T04:52:50Z
+# Hash: sha256:4ed589232d32c4bf69dc33876589c89d672ee72de3e6817cf63fa45d67cfce24
 
 /ip firewall address-list remove [/ip firewall address-list find list=CNv4]
 /ip firewall address-list
@@ -672,8 +672,7 @@
 :do { add address=101.36.64.0/20 list=CNv4} on-error={}
 :do { add address=101.36.128.0/17 list=CNv4} on-error={}
 :do { add address=101.37.0.0/16 list=CNv4} on-error={}
-:do { add address=101.39.0.0/16 list=CNv4} on-error={}
-:do { add address=101.40.0.0/16 list=CNv4} on-error={}
+:do { add address=101.39.224.0/20 list=CNv4} on-error={}
 :do { add address=101.42.0.0/15 list=CNv4} on-error={}
 :do { add address=101.49.148.0/23 list=CNv4} on-error={}
 :do { add address=101.49.206.0/23 list=CNv4} on-error={}
@@ -3456,7 +3455,6 @@
 :do { add address=211.155.16.0/20 list=CNv4} on-error={}
 :do { add address=211.155.32.0/19 list=CNv4} on-error={}
 :do { add address=211.155.80.0/20 list=CNv4} on-error={}
-:do { add address=211.155.128.0/19 list=CNv4} on-error={}
 :do { add address=211.155.160.0/20 list=CNv4} on-error={}
 :do { add address=211.155.176.0/22 list=CNv4} on-error={}
 :do { add address=211.155.184.0/21 list=CNv4} on-error={}
