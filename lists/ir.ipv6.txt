@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv6
-# Last updated: 2026-12-16T16:53:27Z
-# Hash: sha256:b99c39d7b4e4c6bcc3f7e5c319c8bce978f59fd4d429a4786b1ba970b5dc845f
+# Last updated: 2026-12-19T21:03:50Z
+# Hash: sha256:a793a71f3bb21326f345e8507e835edccb18d400a8f38165dd64a88dbb91a65c
 
 2001:678:b0::/47
 2001:678:428::/48
@@ -213,6 +213,7 @@
 2a10:ed40:6::/47
 2a10:ed40:9::/48
 2a10:ed40:a::/47
+2a10:ed40:c::/48
 2a10:ef00::/29
 2a10:f980::/29
 2a10:fa80:1a::/48

@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv4
-# Last updated: 2026-12-19T16:46:11Z
-# Hash: sha256:d21af9c9359e061322f42ef35c9e22c7d17ea7a2280b1930effa863a5f3e2455
+# Last updated: 2026-12-19T21:03:50Z
+# Hash: sha256:b87a29584471c0a35b3b7cebf2f4ded06a395b3a702cc8163838cae8cfd2a900
 
 /ip firewall address-list remove [/ip firewall address-list find list=IRv4]
 /ip firewall address-list
@@ -1898,8 +1898,7 @@
 :do { add address=188.212.22.0/24 list=IRv4} on-error={}
 :do { add address=188.212.48.0/20 list=IRv4} on-error={}
 :do { add address=188.212.64.0/19 list=IRv4} on-error={}
-:do { add address=188.212.96.0/23 list=IRv4} on-error={}
-:do { add address=188.212.99.0/24 list=IRv4} on-error={}
+:do { add address=188.212.96.0/22 list=IRv4} on-error={}
 :do { add address=188.212.144.0/21 list=IRv4} on-error={}
 :do { add address=188.212.160.0/19 list=IRv4} on-error={}
 :do { add address=188.212.200.0/21 list=IRv4} on-error={}
