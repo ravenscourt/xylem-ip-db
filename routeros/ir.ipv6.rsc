@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv6
-# Last updated: 2026-12-19T21:03:50Z
-# Hash: sha256:001dc06b24dbd628212c4764df28bda4a032965a653241822698191373982321
+# Last updated: 2026-12-20T17:02:34Z
+# Hash: sha256:71b11894211114a6fe5f26b327ad4963f83890bed65ad3bde06fc5b980fa193b
 
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=IRv6]
 /ipv6 firewall address-list
@@ -108,7 +108,6 @@
 :do { add address=2a04:2f01:1::/48 list=IRv6} on-error={}
 :do { add address=2a04:2f01:2::/47 list=IRv6} on-error={}
 :do { add address=2a04:2f01:4::/48 list=IRv6} on-error={}
-:do { add address=2a04:5040:6003::/48 list=IRv6} on-error={}
 :do { add address=2a04:87c1::/32 list=IRv6} on-error={}
 :do { add address=2a04:9240::/29 list=IRv6} on-error={}
 :do { add address=2a04:aa00::/31 list=IRv6} on-error={}
