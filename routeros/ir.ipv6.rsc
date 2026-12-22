@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv6
-# Last updated: 2026-12-20T21:19:52Z
-# Hash: sha256:781cd76b283a1805a0dde0328a6c62c5c361a49fe27027dcbefa0a2d7fa0ff50
+# Last updated: 2026-12-22T00:16:45Z
+# Hash: sha256:91aab6b1b1dccb7d7d7883b4fed474b6aee3fd1d31c395e01c991ceabb5f2e83
 
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=IRv6]
 /ipv6 firewall address-list
@@ -49,7 +49,6 @@
 :do { add address=2a01:bd80::/29 list=IRv6} on-error={}
 :do { add address=2a01:e140::/32 list=IRv6} on-error={}
 :do { add address=2a01:f700:1000::/38 list=IRv6} on-error={}
-:do { add address=2a01:fb80::/29 list=IRv6} on-error={}
 :do { add address=2a02:828::/48 list=IRv6} on-error={}
 :do { add address=2a02:2b58::/29 list=IRv6} on-error={}
 :do { add address=2a02:4540::/41 list=IRv6} on-error={}
@@ -108,6 +107,7 @@
 :do { add address=2a04:2f01:1::/48 list=IRv6} on-error={}
 :do { add address=2a04:2f01:2::/47 list=IRv6} on-error={}
 :do { add address=2a04:2f01:4::/48 list=IRv6} on-error={}
+:do { add address=2a04:5040:6003::/48 list=IRv6} on-error={}
 :do { add address=2a04:87c1::/32 list=IRv6} on-error={}
 :do { add address=2a04:9240::/29 list=IRv6} on-error={}
 :do { add address=2a04:aa00::/31 list=IRv6} on-error={}
