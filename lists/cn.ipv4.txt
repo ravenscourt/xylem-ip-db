@@ -1,7 +1,7 @@
 # Country: China (CN)
 # Type: IPv4
-# Last updated: 2026-12-29T23:32:43Z
-# Hash: sha256:16b4a9afd1af82aecfb6efbce8f7af875a72a86dc13deae9e6b2428fa3f1d8c8
+# Last updated: 2026-12-31T05:25:40Z
+# Hash: sha256:fcc097b60b12b6f92badd3555bf8b436b0b72ff8aa7ea3ccb004dee5086aff03
 
 1.1.8.0/24
 1.2.4.0/24
@@ -2503,7 +2503,6 @@
 133.226.32.0/20
 134.175.0.0/16
 138.113.30.0/24
-138.113.40.0/24
 138.113.59.0/24
 138.113.94.0/24
 138.113.96.0/22
