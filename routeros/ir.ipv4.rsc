@@ -1,7 +1,7 @@
 # Country: Iran (IR)
 # Type: IPv4
-# Last updated: 2027-01-01T23:34:32Z
-# Hash: sha256:3cc0395b652d2effea3e62292984eaa30b0cd892fe3d9e253db8c1f4cf6e31a5
+# Last updated: 2027-01-02T13:24:13Z
+# Hash: sha256:6bcd0e88ebb4dbaf11d0c25ecc5c035a12a83a1b2755081b237517809f66e86b
 
 /ip firewall address-list remove [/ip firewall address-list find list=IRv4]
 /ip firewall address-list
@@ -929,8 +929,7 @@
 :do { add address=91.239.192.0/24 list=IRv4} on-error={}
 :do { add address=91.239.210.0/24 list=IRv4} on-error={}
 :do { add address=91.239.214.0/24 list=IRv4} on-error={}
-:do { add address=91.240.60.0/23 list=IRv4} on-error={}
-:do { add address=91.240.63.0/24 list=IRv4} on-error={}
+:do { add address=91.240.60.0/22 list=IRv4} on-error={}
 :do { add address=91.240.95.0/24 list=IRv4} on-error={}
 :do { add address=91.240.180.0/22 list=IRv4} on-error={}
 :do { add address=91.241.20.0/23 list=IRv4} on-error={}
@@ -1008,9 +1007,7 @@
 :do { add address=94.74.170.0/24 list=IRv4} on-error={}
 :do { add address=94.74.172.0/24 list=IRv4} on-error={}
 :do { add address=94.74.174.0/23 list=IRv4} on-error={}
-:do { add address=94.74.176.0/22 list=IRv4} on-error={}
-:do { add address=94.74.180.0/23 list=IRv4} on-error={}
-:do { add address=94.74.183.0/24 list=IRv4} on-error={}
+:do { add address=94.74.176.0/21 list=IRv4} on-error={}
 :do { add address=94.74.186.0/23 list=IRv4} on-error={}
 :do { add address=94.74.188.0/22 list=IRv4} on-error={}
 :do { add address=94.101.128.0/20 list=IRv4} on-error={}
@@ -1808,8 +1805,7 @@
 :do { add address=185.210.200.0/23 list=IRv4} on-error={}
 :do { add address=185.210.203.0/24 list=IRv4} on-error={}
 :do { add address=185.211.88.0/22 list=IRv4} on-error={}
-:do { add address=185.212.48.0/24 list=IRv4} on-error={}
-:do { add address=185.212.50.0/23 list=IRv4} on-error={}
+:do { add address=185.212.48.0/22 list=IRv4} on-error={}
 :do { add address=185.212.192.0/22 list=IRv4} on-error={}
 :do { add address=185.213.8.0/22 list=IRv4} on-error={}
 :do { add address=185.213.164.0/23 list=IRv4} on-error={}
